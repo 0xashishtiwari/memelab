@@ -1,14 +1,12 @@
-# BAKAITI Web
+# MemeLab Web
 
-> Internet pe bakaiti, yahan hoti hai. Create memes. Share laughs. Join the chaos.
+> Internet pe memes, yahan bante hain. Create memes. Share laughs. Join the chaos.
 
 Frontend for the backend API (`../memelab-api`): a feed-first social platform
 with auth, feed, meme editor (Fabric.js), trending/explore, templates, post
 detail and profiles. App data comes from the backend — there is no mock
 data; the one exception is the starter meme catalogue, a curated static
 list of Imgflip template images (see Editor notes).
-(The `memelab-*` package/directory names are technical identifiers and are
-intentionally unchanged.)
 
 ## Stack
 
@@ -40,7 +38,7 @@ Tokens live in `app/globals.css` (`@theme`): marigold primary, per-theme
 `--shadow-card`/`--shadow-pop`, and a type scale — display 26 / title 20 /
 body 15 / caption 13 with matched `leading-*` tokens. Light and dark themes
 are both supported (`components/theme-provider.tsx`, persisted to
-`localStorage: bakaiti-theme`, no-flash init script in the root layout).
+`localStorage: memelab-theme`, no-flash init script in the root layout).
 
 Scrollbars are part of the system, don't fight them at call sites:
 
@@ -132,7 +130,7 @@ message and the file-upload path still works.
 
 The feed's discovery rail has a **Starter memes** panel (32 templates)
 backed by `lib/starter-catalogue.ts`, generated from the backend manifest
-`../memelab-api/bakaiti_indian_meme_starter_100.json`. Every entry is a
+`../memelab-api/memelab_indian_meme_starter_100.json`. Every entry is a
 ready-to-use blank meme template with a verified direct Imgflip image URL
 (HTTP 200, `image/*`, CORS `*` — re-verified before inclusion): 20 Indian
 templates (Mogambo, Hera Pheri, Pushpa, Gabbar, Kaleen Bhaiya, Kohli,

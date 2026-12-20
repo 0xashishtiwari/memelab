@@ -1,6 +1,6 @@
 /**
- * BAKAITI starter catalogue — generated from
- * memelab-api/bakaiti_indian_meme_starter_100.json (source of truth there).
+ * MemeLab starter catalogue — generated from
+ * memelab-api/memelab_indian_meme_starter_100.json (source of truth there).
  *
  * Every entry is a ready-to-use blank meme template with a verified direct
  * Imgflip image URL (HTTP 200, image/*, CORS * — checked 2026-12-18), so

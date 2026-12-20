@@ -175,7 +175,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): AppConfig {
       timeoutMs: intEnv('TREND_DISCOVERY_TIMEOUT_MS', env.TREND_DISCOVERY_TIMEOUT_MS, 15_000, 1),
       redditClientId: env.REDDIT_CLIENT_ID ?? '',
       redditClientSecret: env.REDDIT_CLIENT_SECRET ?? '',
-      redditUserAgent: env.REDDIT_USER_AGENT ?? 'BAKAITI-TrendDiscovery/0.1 (local dev)',
+      redditUserAgent: env.REDDIT_USER_AGENT ?? 'MemeLab-TrendDiscovery/0.1 (local dev)',
       xBearerToken: env.X_BEARER_TOKEN ?? '',
     },
     aiMeme: {

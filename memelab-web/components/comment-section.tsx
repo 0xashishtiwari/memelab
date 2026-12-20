@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Textarea } from "@/components/ui/textarea";
 import { ErrorState, UnauthenticatedPrompt } from "@/components/feedback-states";
-import { BakaitiLoader } from "@/components/app-loader";
+import { MemeLabLoader } from "@/components/app-loader";
 import { UserAvatar } from "@/components/user-avatar";
 import { formatRelativeTime } from "@/lib/format";
 import type { ApiError } from "@/lib/api/errors";
@@ -169,7 +169,7 @@ export function CommentSection({
             </div>
           </form>
         ) : status === "loading" ? (
-          <BakaitiLoader label="Checking your session…" />
+          <MemeLabLoader label="Checking your session…" />
         ) : status === "error" ? (
           <ErrorState error={authError} title="Couldn't check your session" onRetry={() => void refresh()} />
         ) : status === "unauthenticated" ? (

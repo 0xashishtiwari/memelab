@@ -74,22 +74,22 @@ function TemplateCollage() {
 
 export function AuthBrandPanel() {
   return (
-    <aside className="relative hidden flex-col overflow-hidden bg-muted/60 px-10 py-9 lg:flex xl:px-14" aria-label="BAKAITI">
+    <aside className="relative hidden flex-col overflow-hidden bg-muted/60 px-10 py-9 lg:flex xl:px-14" aria-label="MemeLab">
       <motion.div
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.22, ease: "easeOut" }}
         className="flex h-full flex-col"
       >
-        <Link href="/" className="w-fit" aria-label="BAKAITI home">
+        <Link href="/" className="w-fit" aria-label="MemeLab home">
           <Logo />
         </Link>
 
         <div className="mt-auto max-w-md pt-16">
           <h2 className="text-[34px] leading-[1.15] font-bold tracking-[-0.02em] text-foreground">
-            Internet pe bakaiti,
+            Internet pe memes,
             <br />
-            yahan hoti hai.
+            yahan bante hain.
           </h2>
           <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-muted-foreground">
             Create memes. Share laughs. Join the chaos — a desi community of creators, trends and
@@ -102,7 +102,7 @@ export function AuthBrandPanel() {
         </div>
 
         <p className="mt-auto pt-10 text-[13px] text-muted-foreground">
-          BAKAITI — memes, posts and everything the timeline invents next.
+          MemeLab — memes, posts and everything the timeline invents next.
         </p>
       </motion.div>
     </aside>

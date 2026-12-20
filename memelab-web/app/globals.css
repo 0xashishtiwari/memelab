@@ -68,7 +68,7 @@
 
 :root {
   color-scheme: light;
-  /* BAKAITI identity: soft neutral page background, white surfaces,
+  /* MemeLab identity: soft neutral page background, white surfaces,
      near-black text, one marigold accent. The background is slightly
      darker than surfaces so cards/columns read as raised surfaces. */
   --background: oklch(0.98 0 0);

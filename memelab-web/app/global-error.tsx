@@ -23,7 +23,7 @@ export default function GlobalError({
         }}
       >
         <div style={{ textAlign: "center", padding: "2rem" }}>
-          <h1 style={{ fontSize: "1.25rem", fontWeight: 700, margin: "0 0 0.5rem" }}>bakaiti</h1>
+          <h1 style={{ fontSize: "1.25rem", fontWeight: 700, margin: "0 0 0.5rem" }}>MemeLab</h1>
           <p style={{ margin: "0 0 1rem" }}>Something went wrong. Please try again.</p>
           <button
             type="button"

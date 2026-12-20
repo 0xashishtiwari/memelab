@@ -38,19 +38,19 @@ const notoDevanagari = Noto_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: "BAKAITI — Internet pe bakaiti, yahan hoti hai",
+  title: "MemeLab — Internet pe memes, yahan bante hain",
   description:
     "Create memes. Share laughs. Join the chaos. A desi community for memes, trending posts and templates.",
   openGraph: {
-    title: "BAKAITI",
-    description: "Internet pe bakaiti, yahan hoti hai. Create memes. Share laughs. Join the chaos.",
-    siteName: "BAKAITI",
+    title: "MemeLab",
+    description: "Internet pe memes, yahan bante hain. Create memes. Share laughs. Join the chaos.",
+    siteName: "MemeLab",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "BAKAITI",
-    description: "Internet pe bakaiti, yahan hoti hai. Create memes. Share laughs. Join the chaos.",
+    title: "MemeLab",
+    description: "Internet pe memes, yahan bante hain. Create memes. Share laughs. Join the chaos.",
   },
 };
 
@@ -66,10 +66,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             OS preference) so there is no light-flash for dark users. Must
             stay in the root layout for beforeInteractive to work. */}
         <Script
-          id="bakaiti-theme-init"
+          id="memelab-theme-init"
           strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=window.localStorage.getItem('bakaiti-theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light';}catch(e){}})();`,
+            __html: `(function(){try{var t=window.localStorage.getItem('memelab-theme');var d=t==='dark'||(t!=='light'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light';}catch(e){}})();`,
           }}
         />
         <ThemeProvider>

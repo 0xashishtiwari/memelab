@@ -8,7 +8,7 @@
  *                               //   against the best item in the same run
  *     + 0.15 * crossPlatform    // (sourcesSeen - 1) / 2 capped at 1:
  *                               //   seen on 3+ sources = full weight
- *     + 0.15 * regional         // IN = 1.0, GLOBAL = 0.6 (BAKAITI's audience)
+ *     + 0.15 * regional         // IN = 1.0, GLOBAL = 0.6 (MemeLab's audience)
  *     + 0.10 * persistence      // days between firstSeenAt and lastSeenAt,
  *                               //   capped at 14 days
  *   )

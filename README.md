@@ -1,9 +1,9 @@
-# BAKAITI
+# MemeLab
 
-**Internet pe bakaiti, yahan hoti hai.**  
+**Internet pe memes, yahan bante hain.**  
 Create memes. Share laughs. Join the chaos.
 
-BAKAITI is a desi, meme-first social platform for discovering internet culture, creating memes, and sharing image or text posts. Visitors can browse publicly. Registered users can publish and interact through likes and comments.
+MemeLab is a desi, meme-first social platform for discovering internet culture, creating memes, and sharing image or text posts. Visitors can browse publicly. Registered users can publish and interact through likes and comments.
 
 The platform includes a searchable template library, an in-browser meme editor, trend discovery, and an AI-assisted meme production pipeline. The AI pipeline researches trends, proposes meme concepts, generates image candidates, and sends them through human review before publication.
 
@@ -101,7 +101,7 @@ Application-specific documentation:
 
 ## Architecture
 
-BAKAITI is a **modular monolith**. The frontend and backend are separate deployable applications. Backend capabilities are organized into modules in one API process. Background schedulers run inside that API process. The current architecture does not use microservices, Redis, BullMQ or separate worker processes.
+MemeLab is a **modular monolith**. The frontend and backend are separate deployable applications. Backend capabilities are organized into modules in one API process. Background schedulers run inside that API process. The current architecture does not use microservices, Redis, BullMQ or separate worker processes.
 
 ```text
                            VISITORS / USERS
@@ -315,7 +315,7 @@ Remote template images require appropriate CORS headers. If a host blocks canvas
 
 The starter catalogue source is:
 
-- Backend manifest: `memelab-api/bakaiti_indian_meme_starter_100.json`
+- Backend manifest: `memelab-api/memelab_indian_meme_starter_100.json`
 - Frontend data: `memelab-web/lib/starter-catalogue.ts`
 
 The current frontend implementation described in the supplied project README contains 32 starter templates with verified direct Imgflip image URLs. The broader 100-entry catalogue includes formats that may still need an asset and rights review.

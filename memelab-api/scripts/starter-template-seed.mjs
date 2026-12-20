@@ -1,7 +1,7 @@
 /**
  * Starter catalogue -> TEMPLATE_SEED_DATA filter.
  *
- * Reads ../bakaiti_indian_meme_starter_100.json and prints, on stdout, the
+ * Reads ../memelab_indian_meme_starter_100.json and prints, on stdout, the
  * JSON array shape expected by prisma/seed.ts — but ONLY for entries that
  * are explicitly publishable AND have a verified direct image URL. The
  * manifest now carries verified Imgflip blank-template URLs for every
@@ -17,7 +17,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const manifestPath = join(here, "..", "bakaiti_indian_meme_starter_100.json");
+const manifestPath = join(here, "..", "memelab_indian_meme_starter_100.json");
 const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const items = Array.isArray(manifest.items) ? manifest.items : [];
 

@@ -165,7 +165,7 @@ export function UserProfile({ username }: { username: string }) {
   if (error?.isNotFound) {
     return (
       <div className="mx-auto w-full max-w-[640px] px-4 py-6 sm:py-8">
-        <EmptyState title="User not found" description={`@${username} doesn't exist on BAKAITI yet.`} />
+        <EmptyState title="User not found" description={`@${username} doesn't exist on MemeLab yet.`} />
       </div>
     );
   }

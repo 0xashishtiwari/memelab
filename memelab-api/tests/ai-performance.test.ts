@@ -174,7 +174,7 @@ describe('performance snapshots', () => {
     expect(snap.generatedMemeId).toBe(seeded.generatedMemeId);
     expect(snap.likes).toBe(2);
     expect(snap.comments).toBe(1);
-    // Not tracked by BAKAITI: unavailable (null), never invented as zero.
+    // Not tracked by MemeLab: unavailable (null), never invented as zero.
     expect(snap.views).toBeNull();
     expect(snap.shares).toBeNull();
     expect(snap.format).toBe('POV reaction');
@@ -401,7 +401,7 @@ describe('performance guidance (feedback loop)', () => {
       existingConcepts: [],
     };
     const without = ideationPrompt(input);
-    expect(without).not.toContain('Historical BAKAITI performance');
+    expect(without).not.toContain('Historical MemeLab performance');
     const withGuidance = ideationPrompt({ ...input, performanceGuidance: 'GUIDANCE-BLOCK' });
     expect(withGuidance).toContain('GUIDANCE-BLOCK');
   });

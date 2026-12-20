@@ -377,7 +377,7 @@ function GeneratedMemeCard({
           {confirmingPublish ? (
             <div className="flex flex-col gap-2">
               <p role="alert" className="text-sm">
-                Publish this meme to BAKAITI as <span className="font-medium">@bakaiti</span>? It becomes a live
+                Publish this meme to MemeLab as <span className="font-medium">@memelab</span>? It becomes a live
                 public post with the idea caption{relevantAttribution(meme)}.
               </p>
               <div className="flex gap-2">

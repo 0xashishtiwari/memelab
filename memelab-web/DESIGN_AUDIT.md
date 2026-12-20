@@ -1,4 +1,4 @@
-# BAKAITI 2.0 — Design Audit (Phase 0) + Design System (Phase 1)
+# MemeLab 2.0 — Design Audit (Phase 0) + Design System (Phase 1)
 
 Method: every route/component read, plus headless-Chrome screenshots of `/`,
 `/explore`, `/templates`, `/login`, `/editor`, `/users/[username]`,
@@ -76,7 +76,7 @@ Method: every route/component read, plus headless-Chrome screenshots of `/`,
 - **Focus:** shared `focus-visible:ring-3 ring/50` on primitives;
   raw links get `ring-2 ring/70` (Phase 2 applied to PostCard/TemplateCard).
 - **Theming:** `ThemeProvider` (light/dark/system, persisted to
-  `localStorage: bakaiti-theme`, live OS changes) + blocking
+  `localStorage: memelab-theme`, live OS changes) + blocking
   `beforeInteractive` init script in root layout (no flash) + `ThemeToggle`
   in sidebar footer and mobile top bar.
 - **Motion:** existing 150–250ms durations kept; page `body` cross-fades

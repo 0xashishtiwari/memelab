@@ -230,7 +230,7 @@ export interface MemePerformanceSnapshot {
   humorStyle: string | null;
   likes: number;
   comments: number;
-  /** null = BAKAITI does not track this metric (never shown as zero). */
+  /** null = MemeLab does not track this metric (never shown as zero). */
   views: number | null;
   shares: number | null;
   windowStart: string;

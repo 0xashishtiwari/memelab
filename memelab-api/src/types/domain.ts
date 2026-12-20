@@ -522,7 +522,7 @@ export interface GeneratedMemeRepository {
 
 /**
  * One hourly engagement snapshot for an AI-published post. views/shares are
- * null when BAKAITI does not track them — unavailable is never zero.
+ * null when MemeLab does not track them — unavailable is never zero.
  */
 export interface MemePerformanceSnapshotRecord {
   id: string;

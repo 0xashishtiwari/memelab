@@ -124,7 +124,7 @@ const publish = (agent: ReturnType<typeof request.agent>, id: string) =>
   agent.post(`/api/v1/admin/ai-memes/generated/${id}/publish`).send({});
 
 describe('review lifecycle + publishing', () => {
-  it('happy path: approve (no publish) → explicit publish → live BAKAITI post', async () => {
+  it('happy path: approve (no publish) → explicit publish → live MemeLab post', async () => {
     const { ctx, admin } = await adminCtx();
     stubFetch(await imageBuffer());
     const ideaId = await seedIdea(ctx, { caption: 'Seed caption for publish' });
@@ -151,7 +151,7 @@ describe('review lifecycle + publishing', () => {
     const post = published.body.data.post;
     expect(post.type).toBe('MEME');
     expect(post.content).toBe('Seed caption for publish');
-    expect(post.author.username).toBe('bakaiti');
+    expect(post.author.username).toBe('memelab');
     expect(post.imageUrl).toContain('res.cloudinary.com');
 
     // Visible in the public feed and fetchable as a normal post.
@@ -160,7 +160,7 @@ describe('review lifecycle + publishing', () => {
     expect(feed.body.data.posts.map((p: { id: string }) => p.id)).toContain(post.id);
     const single = await request(ctx.app).get(`/api/v1/posts/${post.id}`);
     expect(single.status).toBe(200);
-    expect(single.body.data.post.author.username).toBe('bakaiti');
+    expect(single.body.data.post.author.username).toBe('memelab');
 
     // Audit history: APPROVED then PUBLISHED, both by the admin.
     const detail = await admin.agent.get(`/api/v1/admin/ai-memes/generated/${meme.id}`);
@@ -370,8 +370,8 @@ describe('review lifecycle + publishing', () => {
     expect(a.status).toBe(201);
     expect(b.status).toBe(201);
     expect(a.body.data.post.author.id).toBe(b.body.data.post.author.id);
-    expect(a.body.data.post.author.username).toBe('bakaiti');
-    const bots = [...ctx.db.users.values()].filter((u) => u.username === 'bakaiti');
+    expect(a.body.data.post.author.username).toBe('memelab');
+    const bots = [...ctx.db.users.values()].filter((u) => u.username === 'memelab');
     expect(bots).toHaveLength(1);
     expect(ctx.db.posts.size).toBe(2);
   });

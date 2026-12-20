@@ -7,12 +7,12 @@ import { Compass, Home, Images, LayoutTemplate, LogOut, PenSquare, RefreshCw, Sh
 import { useAuth } from "@/hooks/use-auth";
 import { UserAvatar } from "@/components/user-avatar";
 import { ThemeToggle } from "@/components/theme-provider";
-import { BakaitiLoader } from "@/components/app-loader";
+import { MemeLabLoader } from "@/components/app-loader";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 
-/** BAKAITI brand mark: a speech bubble (bakaiti = lively chatter) with a
- * bold "b" and the marigold accent dot. */
+/** MemeLab brand mark: a speech bubble with a
+ * bold "m" and the marigold accent dot. */
 export function BrandMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 36 36" className={cn("transition-transform duration-200 ease-out", className)} aria-hidden="true" role="presentation">
@@ -30,7 +30,7 @@ export function BrandMark({ className }: { className?: string }) {
         fill="#ffffff"
         fontFamily="inherit"
       >
-        b
+        m
       </text>
       <circle cx="28" cy="9.5" r="2.4" fill="var(--primary)" />
     </svg>
@@ -42,7 +42,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
     <span className="flex items-center gap-2.5">
       <BrandMark className="size-9 shrink-0 text-foreground" />
       {!compact ? (
-        <span className="text-title leading-none font-bold tracking-[-0.03em]">bakaiti</span>
+        <span className="text-title leading-none font-bold tracking-[-0.03em]">MemeLab</span>
       ) : null}
     </span>
   );
@@ -138,7 +138,7 @@ export function SiteSidebar() {
 
   return (
     <aside className="scrollbar-none sticky top-0 hidden h-dvh w-[76px] shrink-0 flex-col overflow-y-auto border-r border-border bg-linear-to-b from-background via-background to-muted/50 px-3 py-5 md:flex lg:w-[264px]">
-      <Link href="/" className="group/logo w-fit rounded-lg px-2 py-1 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none [&_svg]:group-hover/logo:scale-105 [&_svg]:group-hover/logo:-rotate-3" aria-label="BAKAITI home">
+      <Link href="/" className="group/logo w-fit rounded-lg px-2 py-1 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none [&_svg]:group-hover/logo:scale-105 [&_svg]:group-hover/logo:-rotate-3" aria-label="MemeLab home">
         <span className="lg:hidden">
           <Logo compact />
         </span>
@@ -147,7 +147,7 @@ export function SiteSidebar() {
         </span>
       </Link>
       <p className="hidden px-2 pt-1.5 text-caption leading-caption text-muted-foreground lg:block">
-        Internet pe bakaiti, yahan hoti hai.
+        Internet pe memes, yahan bante hain.
       </p>
 
       <nav className="mt-4 space-y-0.5 lg:mt-2" aria-label="Primary">
@@ -183,7 +183,7 @@ export function SiteSidebar() {
         <ThemeToggle />
         {status === "loading" ? (
           <div className="flex h-[52px] items-center justify-center rounded-xl border border-border bg-card px-3">
-            <BakaitiLoader label="Restoring session…" />
+            <MemeLabLoader label="Restoring session…" />
           </div>
         ) : status === "error" ? (
           <div

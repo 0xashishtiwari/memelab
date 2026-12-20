@@ -14,7 +14,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
 
       <main className="flex min-h-dvh flex-col bg-background px-5 py-6 sm:px-10 lg:py-0">
         <div className="flex items-center justify-between lg:hidden">
-          <Link href="/" aria-label="BAKAITI home">
+          <Link href="/" aria-label="MemeLab home">
             <Logo />
           </Link>
           <Link
@@ -30,7 +30,7 @@ export function AuthShell({ children }: { children: ReactNode }) {
         </div>
 
         <p className="pb-1 text-center text-[13px] text-muted-foreground lg:hidden">
-          Internet pe bakaiti, yahan hoti hai.
+          Internet pe memes, yahan bante hain.
         </p>
       </main>
     </div>

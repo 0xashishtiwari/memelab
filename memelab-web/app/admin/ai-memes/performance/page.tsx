@@ -142,7 +142,7 @@ function AdminPerformanceContent() {
       <div className="mt-3">
         <SectionHeading
           title="AI meme performance"
-          description="Likes and comments on published AI memes, snapshotted hourly. Views and shares are not tracked by BAKAITI, so they are shown as unavailable — never as zero. Averages describe correlation on small samples, not causation."
+          description="Likes and comments on published AI memes, snapshotted hourly. Views and shares are not tracked by MemeLab, so they are shown as unavailable — never as zero. Averages describe correlation on small samples, not causation."
         />
       </div>
 

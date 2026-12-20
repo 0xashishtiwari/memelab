@@ -200,9 +200,9 @@ export const TEMPLATE_SECTIONS: Array<{ id: TemplateBrowseSection; label: string
   { id: "classic", label: "Classic" },
 ];
 
-export const FAVORITES_KEY = "bakaiti-editor-favorite-templates";
-export const RECENT_KEY = "bakaiti-editor-recent-templates";
-export const DRAFT_PREFIX = "bakaiti-editor-draft:";
+export const FAVORITES_KEY = "memelab-editor-favorite-templates";
+export const RECENT_KEY = "memelab-editor-recent-templates";
+export const DRAFT_PREFIX = "memelab-editor-draft:";
 
 export interface SavedTemplateRef {
   id: string;

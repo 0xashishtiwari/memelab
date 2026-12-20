@@ -138,7 +138,7 @@ export class GroqProvider implements LlmProvider {
           {
             role: 'system',
             content:
-              'You are BAKAITI\'s AI meme engine. Follow the user\'s hard rules exactly and reply with JSON only.',
+              'You are MemeLab\'s AI meme engine. Follow the user\'s hard rules exactly and reply with JSON only.',
           },
           { role: 'user', content: prompt },
         ],

@@ -143,8 +143,8 @@ or SQL if needed.
 
 #### Starter catalogue seed
 
-`bakaiti_indian_meme_starter_100.json` (filename kept for compatibility;
-it now holds 32 entries) is a curated starter set: 20 Indian blank meme
+`memelab_indian_meme_starter_100.json` (it now holds 32 entries) is a
+curated starter set: 20 Indian blank meme
 templates (individual Imgflip template pages — Mogambo, Hera Pheri,
 Pushpa, Gabbar, Kaleen Bhaiya, Kohli, 3 Idiots scenes…) and 12 internet
 classics from the Imgflip `get_memes` API. Every entry has a verified
@@ -201,7 +201,7 @@ comment → trending → profile) pass against `docker compose` Postgres.
 4. Create a Cloudinary account, put its credentials in env vars, and
    (optionally) seed templates with `TEMPLATE_SEED_DATA` via a Render
    shell / one-off job: `npm run db:seed` (the starter catalogue in
-   `bakaiti_indian_meme_starter_100.json` can be converted to seed data
+   `memelab_indian_meme_starter_100.json` can be converted to seed data
    with `node scripts/starter-template-seed.mjs` — see "Seeding
    templates" above).
 

@@ -80,7 +80,7 @@ export function toApiError(error: unknown): ApiError {
     }
     if (!error.response) {
       return new ApiError(
-        "Cannot reach the BAKAITI API. Check that the backend is running and NEXT_PUBLIC_API_URL is correct.",
+        "Cannot reach the MemeLab API. Check that the backend is running and NEXT_PUBLIC_API_URL is correct.",
         { isNetworkError: true },
       );
     }

@@ -36,7 +36,7 @@ const INDIAN_SIGNALS = [
   'india', 'indian', 'desi', 'mumbai', 'delhi', 'bollywood', 'cricket', 'ipl',
   'jugaad', 'auto wala', 'rickshaw', 'chai', 'aadhar', 'upi ',
 ];
-const MEME_SIGNALS = ['meme', 'template', 'viral', 'funny', 'lol', 'dank', 'bakaiti'];
+const MEME_SIGNALS = ['meme', 'template', 'viral', 'funny', 'lol', 'dank', 'memelab'];
 const NEWS_SIGNALS = [
   'election result', 'stock market', 'shares', 'sensex', 'nifty', 'earthquake',
   'monsoon update', 'weather forecast', 'budget 20', 'breaking news', 'court verdict',

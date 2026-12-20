@@ -10,7 +10,7 @@ async function LoginContent({ searchParams }: PageProps<"/login">) {
       <div>
         <h1 className="text-[26px] font-bold tracking-[-0.01em]">Welcome back</h1>
         <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
-          Log in to BAKAITI to post, like and join the conversation.
+          Log in to MemeLab to post, like and join the conversation.
         </p>
       </div>
       <div className="mt-7">

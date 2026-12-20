@@ -164,7 +164,7 @@ export function LoginForm({ next }: { next?: string }) {
         {pending ? "Logging in…" : "Log in"}
       </Button>
       <p className="pt-1 text-center text-sm text-muted-foreground">
-        New to BAKAITI?{" "}
+        New to MemeLab?{" "}
         <Link href="/register" className="font-medium text-foreground underline-offset-2 hover:underline">
           Create an account
         </Link>

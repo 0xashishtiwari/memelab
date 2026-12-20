@@ -303,7 +303,7 @@ model GeneratedMemeEvent {
 /// One row per (postId, hourly windowStart) — re-collecting within the same
 /// hour upserts the same row instead of duplicating. likes/comments are
 /// counted from the real Like/Comment tables; views/shares are NULL when
-/// BAKAITI does not track them (unavailable is never recorded as zero).
+/// MemeLab does not track them (unavailable is never recorded as zero).
 /// Idea dimensions (category/format/language/humorStyle) are denormalized
 /// at capture time so historical snapshots survive later edits.
 model MemePerformanceSnapshot {

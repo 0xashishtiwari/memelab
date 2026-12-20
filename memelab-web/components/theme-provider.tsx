@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 export type Theme = "light" | "dark" | "system";
 type ResolvedTheme = "light" | "dark";
 
-const STORAGE_KEY = "bakaiti-theme";
+const STORAGE_KEY = "memelab-theme";
 
 interface ThemeContextValue {
   theme: Theme;

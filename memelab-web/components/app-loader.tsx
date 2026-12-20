@@ -5,14 +5,14 @@ import { BrandMark } from "@/components/site-sidebar";
 import { cn } from "@/lib/utils";
 
 /**
- * The one BAKAITI loader, used everywhere (route loading, session restore,
+ * The one MemeLab loader, used everywhere (route loading, session restore,
  * layout fallback, admin gates) instead of ad-hoc spinners/skeletons:
  * the bouncing speech-bubble mark, an indeterminate progress bar, and the
  * three-dot "chat" pulse. Keep all loading UI on these two components.
  */
 
 /** Inline variant for tight spaces (nav bars, buttons rows, banners). */
-export function BakaitiLoader({ label, className }: { label?: string; className?: string }) {
+export function MemeLabLoader({ label, className }: { label?: string; className?: string }) {
   return (
     <span role="status" aria-label={label ?? "Loading"} className={cn("inline-flex items-center gap-2", className)}>
       <span className="flex items-end gap-1" aria-hidden="true">
@@ -31,7 +31,7 @@ export function BakaitiLoader({ label, className }: { label?: string; className?
 }
 
 /** Full-page variant: route transitions (app/loading.tsx) and session restore. */
-export function AppLoader({ message = "Loading bakaiti…", className }: { message?: string; className?: string }) {
+export function AppLoader({ message = "Loading MemeLab…", className }: { message?: string; className?: string }) {
   return (
     <div
       role="status"
@@ -45,7 +45,7 @@ export function AppLoader({ message = "Loading bakaiti…", className }: { messa
       >
         <BrandMark className="size-14 text-foreground" />
       </motion.div>
-      <p className="text-title leading-none font-bold tracking-[-0.03em]">bakaiti</p>
+      <p className="text-title leading-none font-bold tracking-[-0.03em]">MemeLab</p>
       <div className="h-1 w-44 overflow-hidden rounded-full bg-muted" aria-hidden="true">
         <motion.div
           className="h-full w-1/3 rounded-full bg-primary"
@@ -53,7 +53,7 @@ export function AppLoader({ message = "Loading bakaiti…", className }: { messa
           transition={{ duration: 1.1, repeat: Infinity, ease: "easeInOut" }}
         />
       </div>
-      <BakaitiLoader label={message} />
+      <MemeLabLoader label={message} />
     </div>
   );
 }

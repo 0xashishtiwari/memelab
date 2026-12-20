@@ -12,7 +12,7 @@ import type {
 /**
  * Phase 6 performance tracking for AI-published memes.
  *
- * Metrics honesty: BAKAITI tracks likes (Like rows) and comments (Comment
+ * Metrics honesty: MemeLab tracks likes (Like rows) and comments (Comment
  * rows) only. There is no view counter and no share endpoint, so
  * views/shares are always recorded as null (unavailable) — never invented,
  * never zero. "Engagement" here always means likes + comments.
@@ -46,7 +46,7 @@ export interface PerformanceDashboard {
   totalLikes: number;
   totalComments: number;
   avgEngagement: number;
-  /** BAKAITI does not track these; surfaced explicitly instead of as 0. */
+  /** MemeLab does not track these; surfaced explicitly instead of as 0. */
   metricsAvailable: { likes: true; comments: true; views: false; shares: false };
   byFormat: DimensionAggregate[];
   byLanguage: DimensionAggregate[];
@@ -137,7 +137,7 @@ export function buildPerformanceGuidance(dashboard: PerformanceDashboard): strin
   }
   if (lines.length === 0) return null;
   return [
-    'Historical BAKAITI performance of published AI memes (likes+comments; correlation only, NOT causation; small samples):',
+    'Historical MemeLab performance of published AI memes (likes+comments; correlation only, NOT causation; small samples):',
     ...lines,
     'When a concept genuinely fits the trend, prefer patterns from the stronger side; never force a format/language just for this.',
   ].join('\n');

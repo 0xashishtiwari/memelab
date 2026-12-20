@@ -253,8 +253,8 @@ export class MemeGenerationService {
   private ensureFontConfig(): Promise<void> {
     this.fontConfigReady ??= (async () => {
       try {
-        const confDir = join(tmpdir(), 'bakaiti-fonts');
-        const cacheDir = join(tmpdir(), 'bakaiti-fontcache');
+        const confDir = join(tmpdir(), 'memelab-fonts');
+        const cacheDir = join(tmpdir(), 'memelab-fontcache');
         await mkdir(confDir, { recursive: true });
         await mkdir(cacheDir, { recursive: true });
         const toXmlPath = (p: string) => p.replace(/\\/g, '/');
@@ -347,7 +347,7 @@ export class MemeGenerationService {
       svgTextLines([idea.title], W / 2, titleY, 44, palette.accent, 700),
       svgTextLines(caption.lines, W / 2, captionStartY, caption.fontSize, palette.fg, 700),
       svgTextLines(punchline.lines, W / 2, punchlineStartY, punchline.fontSize, palette.fg, 400),
-      `<text x="${W - 60}" y="${H - 40}" text-anchor="end" font-family="${FONT_FAMILY}" font-size="28" font-weight="700" fill="${palette.fg}" opacity="0.75">BAKAITI</text>`,
+      `<text x="${W - 60}" y="${H - 40}" text-anchor="end" font-family="${FONT_FAMILY}" font-size="28" font-weight="700" fill="${palette.fg}" opacity="0.75">MemeLab</text>`,
       '</svg>',
     ].join('');
 

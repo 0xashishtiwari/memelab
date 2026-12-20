@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { Compass, Home, LayoutTemplate, PenSquare, RefreshCw, User } from "lucide-react";
 import { useAuth } from "@/hooks/use-auth";
-import { BakaitiLoader } from "@/components/app-loader";
+import { MemeLabLoader } from "@/components/app-loader";
 import { Logo } from "@/components/site-sidebar";
 import { UserAvatar } from "@/components/user-avatar";
 import { ThemeToggle } from "@/components/theme-provider";
@@ -29,7 +29,7 @@ export function MobileNav() {
     <>
       {/* Compact top bar */}
       <header className="sticky top-0 z-40 flex h-14 items-center gap-3 border-b border-border bg-background/90 px-4 backdrop-blur md:hidden">
-        <Link href="/" aria-label="BAKAITI home">
+        <Link href="/" aria-label="MemeLab home">
           <Logo />
         </Link>
         <div className="ml-auto flex items-center gap-2">
@@ -39,7 +39,7 @@ export function MobileNav() {
               <UserAvatar user={user} size="sm" />
             </Link>
           ) : status === "loading" ? (
-            <BakaitiLoader />
+            <MemeLabLoader />
           ) : status === "error" ? (
             <button
               type="button"
