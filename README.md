@@ -1,50 +1,36 @@
-```{=html}
 <!--
   MemeLab README
   Keep the feature and architecture claims aligned with the current codebase.
 -->
-```
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:EA580C,100:F59E0B&height=190&section=header&text=MemeLab&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Internet%20pe%20memes,%20yahan%20bante%20hain.&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="MemeLab banner" />`{=html}
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:EA580C,100:F59E0B&height=190&section=header&text=MemeLab&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Internet%20pe%20memes,%20yahan%20bante%20hain.&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="MemeLab banner" />
 
-`<a href="#product-overview">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=650&lines=Discover+what's+trending.;Create+memes+in+the+browser.;Share+the+chaos.+Keep+it+desi." alt="Discover, create and share memes" />`{=html}
-`</a>`{=html}
+<a href="#product-overview">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=650&lines=Discover+what's+trending.;Create+memes+in+the+browser.;Share+the+chaos.+Keep+it+desi." alt="Discover, create and share memes" />
+</a>
 
-```{=html}
 <p>
-```
-`<strong>`{=html}A desi, meme-first social platform for internet
-culture.`</strong>`{=html}`<br/>`{=html} Discover trends, create memes,
+<strong>A desi, meme-first social platform for internet
+culture.</strong><br/> Discover trends, create memes,
 and share image or text posts.
-```{=html}
 </p>
-```
-```{=html}
 <p>
-```
-`<img src="https://img.shields.io/badge/Next.js-16-111111?logo=next.js&logoColor=white" alt="Next.js 16"/>`{=html}
-`<img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React 19"/>`{=html}
-`<img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>`{=html}
-`<img src="https://img.shields.io/badge/Express-5-111111?logo=express&logoColor=white" alt="Express 5"/>`{=html}
-`<img src="https://img.shields.io/badge/PostgreSQL-Prisma-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL and Prisma"/>`{=html}
-`<img src="https://img.shields.io/badge/AI-LangGraph.js-EA580C" alt="LangGraph.js"/>`{=html}
-```{=html}
+<img src="https://img.shields.io/badge/Next.js-16-111111?logo=next.js&logoColor=white" alt="Next.js 16"/>
+<img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React 19"/>
+<img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Express-5-111111?logo=express&logoColor=white" alt="Express 5"/>
+<img src="https://img.shields.io/badge/PostgreSQL-Prisma-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL and Prisma"/>
+<img src="https://img.shields.io/badge/AI-LangGraph.js-EA580C" alt="LangGraph.js"/>
 </p>
-```
-```{=html}
 <p>
-```
-`<a href="#architecture">`{=html}Architecture`</a>`{=html} ·
-`<a href="#ai-meme-engine">`{=html}AI Meme Engine`</a>`{=html} ·
-`<a href="#local-development">`{=html}Run locally`</a>`{=html} ·
-`<a href="#limitations-and-roadmap">`{=html}Roadmap`</a>`{=html}
-```{=html}
+<a href="#architecture">Architecture</a> ·
+<a href="#ai-meme-engine">AI Meme Engine</a> ·
+<a href="#local-development">Run locally</a> ·
+<a href="#limitations-and-roadmap">Roadmap</a>
 </p>
-```
-:::
+</div>
 
-------------------------------------------------------------------------
+---
 
 ## What is MemeLab?
 
@@ -65,50 +51,28 @@ publication.
 > proposed product direction, not a shipped feature unless verified in
 > the current codebase.
 
-```{=html}
 <details>
-```
-```{=html}
 <summary>
-```
-`<strong>`{=html}At a glance`</strong>`{=html}
-```{=html}
+<strong>At a glance</strong>
 </summary>
-```
-  -----------------------------------------------------------------------
-  Capability                          What it does
-  ----------------------------------- -----------------------------------
-  Discover                            Browse public feeds, trending
-                                      posts, templates and categories
 
-  Create                              Build memes with a Fabric.js canvas
-                                      editor
 
-  Publish                             Share image/meme posts and text
-                                      posts
+| Capability | What it does |
+| --- | --- |
+| Discover | Browse public feeds, trending posts, templates and categories |
+| Create | Build memes with a Fabric.js canvas editor |
+| Publish | Share image/meme posts and text posts |
+| Engage | Like posts and write comments |
+| Explore trends | Collect, normalize, deduplicate and review trend candidates |
+| AI production | Research trends, score ideas, generate image candidates and validate assets |
+| Human control | Review, approve, reject and explicitly publish AI-generated memes |
+| Learn | Track likes and comments through timestamped performance snapshots |
 
-  Engage                              Like posts and write comments
 
-  Explore trends                      Collect, normalize, deduplicate and
-                                      review trend candidates
 
-  AI production                       Research trends, score ideas,
-                                      generate image candidates and
-                                      validate assets
-
-  Human control                       Review, approve, reject and
-                                      explicitly publish AI-generated
-                                      memes
-
-  Learn                               Track likes and comments through
-                                      timestamped performance snapshots
-  -----------------------------------------------------------------------
-
-```{=html}
 </details>
-```
 
-------------------------------------------------------------------------
+---
 
 ## Contents
 
@@ -133,48 +97,23 @@ publication.
 -   [Limitations and roadmap](#limitations-and-roadmap)
 -   [Contributing](#contributing)
 
-------------------------------------------------------------------------
+---
 
 ## Product overview
 
-  -----------------------------------------------------------------------
-  Area                                Capabilities
-  ----------------------------------- -----------------------------------
-  Public discovery                    Home feed, For You and Trending
-                                      views, Explore, templates and
-                                      categories
-
-  Social publishing                   Image/meme posts and text posts
-
-  Accounts                            Registration, login, logout,
-                                      profiles and profile posts
-
-  Engagement                          Likes and comments
-
-  Templates                           Searchable template library,
-                                      categories and starter formats
-
-  Meme creation                       Fabric.js editor, uploads, text,
-                                      shapes, stickers, layers and PNG
-                                      export
-
-  Trend discovery                     External source adapters,
-                                      normalization, deduplication and
-                                      admin review
-
-  AI meme production                  Research, verification, scoring,
-                                      ideation, quality checks and image
-                                      generation
-
-  Human review                        Approval, rejection, reviewer notes
-                                      and append-only audit events
-
-  Publishing                          Explicit admin publish action
-                                      through the existing Posts service
-
-  Performance                         Timestamped likes/comments
-                                      snapshots and aggregate guidance
-  -----------------------------------------------------------------------
+| Area | Capabilities |
+| --- | --- |
+| Public discovery | Home feed, For You and Trending views, Explore, templates and categories |
+| Social publishing | Image/meme posts and text posts |
+| Accounts | Registration, login, logout, profiles and profile posts |
+| Engagement | Likes and comments |
+| Templates | Searchable template library, categories and starter formats |
+| Meme creation | Fabric.js editor, uploads, text, shapes, stickers, layers and PNG export |
+| Trend discovery | External source adapters, normalization, deduplication and admin review |
+| AI meme production | Research, verification, scoring, ideation, quality checks and image generation |
+| Human review | Approval, rejection, reviewer notes and append-only audit events |
+| Publishing | Explicit admin publish action through the existing Posts service |
+| Performance | Timestamped likes/comments snapshots and aggregate guidance |
 
 ### Product principles
 
@@ -187,13 +126,13 @@ publication.
 5.  Unavailable metrics must be represented as unavailable, not zero.
 6.  Preserve existing behavior when extending the platform.
 
-------------------------------------------------------------------------
+---
 
 ## Repository structure
 
 This is a two-application monorepo.
 
-``` text
+```text
 .
 ├── memelab-web/                 # Next.js frontend
 │   ├── app/                     # App Router pages and layouts
@@ -219,11 +158,12 @@ This is a two-application monorepo.
 └── README.md
 ```
 
-Application-specific documentation: -
-[`memelab-web/README.md`](memelab-web/README.md) -
-[`memelab-api/README.md`](memelab-api/README.md)
+Application-specific documentation:
 
-------------------------------------------------------------------------
+- [`memelab-web/README.md`](memelab-web/README.md)
+- [`memelab-api/README.md`](memelab-api/README.md)
+
+---
 
 ## Architecture
 
@@ -233,7 +173,7 @@ in one API process. Background schedulers run inside that API process.
 The current architecture does not use microservices, Redis, BullMQ or
 separate worker processes.
 
-``` mermaid
+```mermaid
 flowchart TB
     U["Visitors / Users"] --> WEB["Next.js 16 Frontend<br/>Feed · Explore · Templates<br/>Profiles · Fabric.js Editor · Admin"]
     WEB <-->|"HTTPS + httpOnly cookie"| API["Express 5 REST API<br/>/api/v1<br/>Helmet · CORS · CSRF · Rate limits · Zod"]
@@ -269,7 +209,7 @@ flowchart TB
 
 ### Request lifecycle
 
-``` text
+```text
 HTTP Request
   -> Router
   -> Authentication / Authorization / Validation
@@ -298,73 +238,61 @@ Prisma-backed repositories; tests can use in-memory fakes.
 Because schedulers run in-process, scheduled ticks require the API
 process to be alive.
 
-------------------------------------------------------------------------
+---
 
 ## Technology stack
 
 ### Frontend
 
-  Technology                          Role
-  ----------------------------------- --------------------------------
-  Next.js 16                          Framework and App Router
-  React 19                            UI
-  TypeScript                          Static typing
-  Tailwind CSS 4                      Styling
-  Base UI / shadcn-style primitives   Accessible components
-  Lucide React                        Icons
-  Framer Motion                       Micro-interactions
-  Fabric.js                           Meme editor canvas
-  Axios                               API communication
-  Geist Sans / Mono                   Typography
-  Noto Sans Devanagari                Hindi and Devanagari rendering
+| Technology | Role |
+| --- | --- |
+| Next.js 16 | Framework and App Router |
+| React 19 | UI |
+| TypeScript | Static typing |
+| Tailwind CSS 4 | Styling |
+| Base UI / shadcn-style primitives | Accessible components |
+| Lucide React | Icons |
+| Framer Motion | Micro-interactions |
+| Fabric.js | Meme editor canvas |
+| Axios | API communication |
+| Geist Sans / Mono | Typography |
+| Noto Sans Devanagari | Hindi and Devanagari rendering |
 
 ### Backend
 
-  Technology               Role
-  ------------------------ ----------------------------------
-  Node.js 20+              Runtime
-  Express 5                HTTP API
-  TypeScript               Static typing
-  PostgreSQL               Persistent database
-  Prisma 6                 ORM and migrations
-  Zod                      Validation and structured output
-  JWT + httpOnly cookies   Authentication
-  bcryptjs                 Password hashing
-  Cloudinary               Image storage
-  Sharp                    Image processing and rendering
-  Pino                     Structured logging
-  Swagger / OpenAPI        API documentation
-  Vitest + Supertest       Automated testing
+| Technology | Role |
+| --- | --- |
+| Node.js 20+ | Runtime |
+| Express 5 | HTTP API |
+| TypeScript | Static typing |
+| PostgreSQL | Persistent database |
+| Prisma 6 | ORM and migrations |
+| Zod | Validation and structured output |
+| JWT + httpOnly cookies | Authentication |
+| bcryptjs | Password hashing |
+| Cloudinary | Image storage |
+| Sharp | Image processing and rendering |
+| Pino | Structured logging |
+| Swagger / OpenAPI | API documentation |
+| Vitest + Supertest | Automated testing |
 
 ### AI and discovery
 
-  -----------------------------------------------------------------------
-  Technology                          Role
-  ----------------------------------- -----------------------------------
-  LangGraph.js                        Stateful AI workflow orchestration
-
-  Groq                                Primary LLM provider when
-                                      configured
-
-  `openai/gpt-oss-120b`               Primary model in the audited
-                                      configuration
-
-  Gemini                              Fallback LLM provider
-
-  Tavily                              Web search and research
-
-  Google Trends RSS                   Trend discovery
-
-  Imgflip                             Meme template discovery
-
-  Reddit / X adapters                 Optional sources requiring
-                                      credentials and access
-  -----------------------------------------------------------------------
+| Technology | Role |
+| --- | --- |
+| LangGraph.js | Stateful AI workflow orchestration |
+| Groq | Primary LLM provider when configured |
+| `openai/gpt-oss-120b` | Primary model in the audited configuration |
+| Gemini | Fallback LLM provider |
+| Tavily | Web search and research |
+| Google Trends RSS | Trend discovery |
+| Imgflip | Meme template discovery |
+| Reddit / X adapters | Optional sources requiring credentials and access |
 
 The provider and model actually used should be recorded with research
 and generation records.
 
-------------------------------------------------------------------------
+---
 
 ## Frontend
 
@@ -372,23 +300,23 @@ The frontend uses the Next.js App Router.
 
 ### Routes
 
-  Route                           Purpose
-  ------------------------------- -------------------------------------------------
-  `/` and `/feed`                 Home feed, For You and Trending, discovery rail
-  `/explore`                      Trending posts and discovery
-  `/templates`                    Searchable template library
-  `/posts/[postId]`               Post detail and comments
-  `/users/[username]`             Public profile and posts
-  `/editor`                       Meme editor
-  `/login`                        Login
-  `/register`                     Registration
-  `/admin/trends`                 Trend candidate review
-  `/admin/ai-memes`               Generated meme review and publishing
-  `/admin/ai-memes/performance`   AI meme performance dashboard
+| Route | Purpose |
+| --- | --- |
+| `/` and `/feed` | Home feed, For You and Trending, discovery rail |
+| `/explore` | Trending posts and discovery |
+| `/templates` | Searchable template library |
+| `/posts/[postId]` | Post detail and comments |
+| `/users/[username]` | Public profile and posts |
+| `/editor` | Meme editor |
+| `/login` | Login |
+| `/register` | Registration |
+| `/admin/trends` | Trend candidate review |
+| `/admin/ai-memes` | Generated meme review and publishing |
+| `/admin/ai-memes/performance` | AI meme performance dashboard |
 
 ### Code organization
 
-``` text
+```text
 memelab-web/
 ├── app/                 # Routes, layouts, providers and global styles
 ├── components/
@@ -472,7 +400,7 @@ The seed conversion script must emit only entries marked publishable
 with a verified image asset and required provenance. Never infer
 publishability from a source page URL.
 
-------------------------------------------------------------------------
+---
 
 ## Backend
 
@@ -480,38 +408,18 @@ The API is an Express 5 application mounted at `/api/v1`.
 
 ### Module map
 
-  -------------------------------------------------------------------------------
-  Module                  API mount                       Responsibility
-  ----------------------- ------------------------------- -----------------------
-  `auth`                  `/api/v1/auth`                  Register, login, logout
-                                                          and current session
-
-  `users`                 `/api/v1/users`                 Profiles, profile edits
-                                                          and user posts
-
-  `posts`                 `/api/v1/posts`                 Feed and text/meme post
-                                                          CRUD
-
-  `likes`                 `/api/v1/posts/:id/like`        Like and unlike
-
-  `comments`              `/api/v1/posts/:id/comments`,   Comment creation and
-                          `/api/v1/comments`              pagination
-
-  `templates`             `/api/v1/templates`             Template library,
-                                                          search and categories
-
-  `trending`              `/api/v1/trending`              Ranked posts
-
-  `trends`                `/api/v1/trends`,               Trend candidates and
-                          `/api/v1/admin/trends`          admin review
-
-  `ai-meme-engine`        `/api/v1/admin/ai-memes`        AI jobs, research,
-                                                          ideation, generation,
-                                                          review and publishing
-
-  `performance`           Admin AI meme performance       Snapshot collection and
-                          routes                          aggregation
-  -------------------------------------------------------------------------------
+| Module | API mount | Responsibility |
+| --- | --- | --- |
+| `auth` | `/api/v1/auth` | Register, login, logout and current session |
+| `users` | `/api/v1/users` | Profiles, profile edits and user posts |
+| `posts` | `/api/v1/posts` | Feed and text/meme post CRUD |
+| `likes` | `/api/v1/posts/:id/like` | Like and unlike |
+| `comments` | `/api/v1/posts/:id/comments`, `/api/v1/comments` | Comment creation and pagination |
+| `templates` | `/api/v1/templates` | Template library, search and categories |
+| `trending` | `/api/v1/trending` | Ranked posts |
+| `trends` | `/api/v1/trends`, `/api/v1/admin/trends` | Trend candidates and admin review |
+| `ai-meme-engine` | `/api/v1/admin/ai-memes` | AI jobs, research, ideation, generation, review and publishing |
+| `performance` | Admin AI meme performance routes | Snapshot collection and aggregation |
 
 ### Shared infrastructure
 
@@ -538,7 +446,7 @@ The API is an Express 5 application mounted at `/api/v1`.
 Binary image data is not stored in PostgreSQL or on the API's ephemeral
 disk.
 
-------------------------------------------------------------------------
+---
 
 ## AI meme engine
 
@@ -547,7 +455,7 @@ as a human-controlled content production pipeline.
 
 ### Workflow
 
-``` text
+```text
 Discovery
    |
    v
@@ -696,34 +604,26 @@ Performance guidance is added to future ideation prompts only after a
 configured minimum sample threshold is met. It is observational and must
 not be treated as causal evidence.
 
-------------------------------------------------------------------------
+---
 
 ## Trend discovery
 
 The separate trend discovery module collects candidate topics from
 configured sources.
 
-  -----------------------------------------------------------------------
-  Source                  Purpose                 Availability
-  ----------------------- ----------------------- -----------------------
-  Imgflip                 Meme template discovery Adapter implemented
-
-  Google Trends RSS       Search interest and     Configured RSS adapter
-                          emerging topics         
-
-  Reddit                  Public discussion       Requires approved
-                          discovery               credentials/access
-
-  X                       Public trend discovery  Requires API access and
-                                                  token
-  -----------------------------------------------------------------------
+| Source | Purpose | Availability |
+| --- | --- | --- |
+| Imgflip | Meme template discovery | Adapter implemented |
+| Google Trends RSS | Search interest and emerging topics | Configured RSS adapter |
+| Reddit | Public discussion discovery | Requires approved credentials/access |
+| X | Public trend discovery | Requires API access and token |
 
 Source availability depends on credentials, provider access and rate
 limits.
 
 ### Discovery flow
 
-``` text
+```text
 Fetch sources
    -> Normalize candidate data
    -> Deduplicate
@@ -739,7 +639,7 @@ Verify effective values in each environment.
 
 Trend candidates are not automatically public posts.
 
-------------------------------------------------------------------------
+---
 
 ## Database
 
@@ -747,20 +647,20 @@ PostgreSQL is accessed through Prisma.
 
 ### Main models
 
-  Model                       Responsibility
-  --------------------------- ---------------------------------------
-  `User`                      Accounts and profile information
-  `Post`                      Text and meme posts
-  `Like`                      User-post likes
-  `Comment`                   Post comments
-  `Template`                  Approved/editor template records
-  `TrendCandidate`            Discovered trend candidates
-  `TrendResearch`             Research and verification results
-  `MemeIdea`                  Meme concepts and quality data
-  `GeneratedMeme`             Rendered assets and lifecycle state
-  `GeneratedMemeEvent`        Append-only review/publishing audit
-  `MemeGenerationJob`         Manual and scheduled AI workflow runs
-  `MemePerformanceSnapshot`   Time-window performance measurements
+| Model | Responsibility |
+| --- | --- |
+| `User` | Accounts and profile information |
+| `Post` | Text and meme posts |
+| `Like` | User-post likes |
+| `Comment` | Post comments |
+| `Template` | Approved/editor template records |
+| `TrendCandidate` | Discovered trend candidates |
+| `TrendResearch` | Research and verification results |
+| `MemeIdea` | Meme concepts and quality data |
+| `GeneratedMeme` | Rendered assets and lifecycle state |
+| `GeneratedMemeEvent` | Append-only review/publishing audit |
+| `MemeGenerationJob` | Manual and scheduled AI workflow runs |
+| `MemePerformanceSnapshot` | Time-window performance measurements |
 
 ### Important constraints
 
@@ -787,25 +687,25 @@ conversion script must emit only entries with `publishable: true`, a
 verified image asset and the required provenance. Backend checks must
 not trust frontend flags.
 
-------------------------------------------------------------------------
+---
 
 ## API conventions
 
 Base URL:
 
-``` text
+```text
 http://localhost:4000/api/v1
 ```
 
 Production:
 
-``` text
+```text
 https://<api-host>/api/v1
 ```
 
 Swagger/OpenAPI:
 
-``` text
+```text
 /api/docs
 ```
 
@@ -813,7 +713,7 @@ Swagger/OpenAPI:
 
 Success:
 
-``` json
+```json
 {
   "success": true,
   "message": "Request completed",
@@ -823,7 +723,7 @@ Success:
 
 Failure:
 
-``` json
+```json
 {
   "success": false,
   "message": "Request could not be completed",
@@ -844,7 +744,7 @@ Login and registration set an httpOnly `access_token` cookie. The
 frontend uses credentialed Axios requests. Tokens are not stored in
 localStorage.
 
-------------------------------------------------------------------------
+---
 
 ## Security and content rights
 
@@ -884,7 +784,7 @@ localStorage.
 -   Do not use meme quality scoring as a substitute for safety
     moderation.
 
-------------------------------------------------------------------------
+---
 
 ## Environment variables
 
@@ -895,13 +795,13 @@ commit `.env` or `.env.local`.
 
 File: `memelab-web/.env.local`
 
-  Variable                Purpose
-  ----------------------- -------------------------------------------
-  `NEXT_PUBLIC_API_URL`   Backend API base URL, including `/api/v1`
+| Variable | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_API_URL` | Backend API base URL, including `/api/v1` |
 
 Example:
 
-``` env
+```env
 NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
 ```
 
@@ -911,52 +811,36 @@ File: `memelab-api/.env`
 
 Core production variables include:
 
-  Variable                  Purpose
-  ------------------------- ------------------------------------------------
-  `NODE_ENV`                Runtime environment
-  `PORT`                    HTTP server port
-  `DATABASE_URL`            PostgreSQL connection string
-  `JWT_SECRET`              JWT signing secret; use at least 32 characters
-  `FRONTEND_URL`            Comma-separated trusted frontend origins
-  `COOKIE_SAME_SITE`        Cookie SameSite policy
-  `COOKIE_SECURE`           Secure-cookie flag
-  `CLOUDINARY_CLOUD_NAME`   Cloudinary account
-  `CLOUDINARY_API_KEY`      Cloudinary API key
-  `CLOUDINARY_API_SECRET`   Cloudinary API secret
-  `ADMIN_EMAILS`            Admin account allow-list
+| Variable | Purpose |
+| --- | --- |
+| `NODE_ENV` | Runtime environment |
+| `PORT` | HTTP server port |
+| `DATABASE_URL` | PostgreSQL connection string |
+| `JWT_SECRET` | JWT signing secret; use at least 32 characters |
+| `FRONTEND_URL` | Comma-separated trusted frontend origins |
+| `COOKIE_SAME_SITE` | Cookie SameSite policy |
+| `COOKIE_SECURE` | Secure-cookie flag |
+| `CLOUDINARY_CLOUD_NAME` | Cloudinary account |
+| `CLOUDINARY_API_KEY` | Cloudinary API key |
+| `CLOUDINARY_API_SECRET` | Cloudinary API secret |
+| `ADMIN_EMAILS` | Admin account allow-list |
 
 AI and discovery variables include:
 
-  -----------------------------------------------------------------------
-  Variable                            Purpose
-  ----------------------------------- -----------------------------------
-  `TREND_DISCOVERY_ENABLED`           Enable trend scheduler
-
-  `AI_MEME_ENABLED`                   Enable AI meme scheduler
-
-  `GROQ_API_KEY`                      Groq credentials
-
-  `GEMINI_API_KEY`                    Gemini credentials/fallback
-
-  `TAVILY_API_KEY`                    Tavily search
-
-  `AI_LLM_PROVIDER`                   Research provider selection
-
-  `AI_IDEATION_PROVIDER`              Ideation provider selection
-
-  `AI_MEME_MAX_RUNS_PER_DAY`          Daily job creation cap; set a
-                                      finite production value
-
-  `AI_MEME_*`                         AI workflow limits, intervals,
-                                      thresholds and execution settings
-
-  `REDDIT_*`                          Reddit adapter credentials/settings
-
-  `X_BEARER_TOKEN`                    X API access
-
-  `TEMPLATE_SEED_DATA`                JSON input for explicit template
-                                      seeding
-  -----------------------------------------------------------------------
+| Variable | Purpose |
+| --- | --- |
+| `TREND_DISCOVERY_ENABLED` | Enable trend scheduler |
+| `AI_MEME_ENABLED` | Enable AI meme scheduler |
+| `GROQ_API_KEY` | Groq credentials |
+| `GEMINI_API_KEY` | Gemini credentials/fallback |
+| `TAVILY_API_KEY` | Tavily search |
+| `AI_LLM_PROVIDER` | Research provider selection |
+| `AI_IDEATION_PROVIDER` | Ideation provider selection |
+| `AI_MEME_MAX_RUNS_PER_DAY` | Daily job creation cap; set a finite production value |
+| `AI_MEME_*` | AI workflow limits, intervals, thresholds and execution settings |
+| `REDDIT_*` | Reddit adapter credentials/settings |
+| `X_BEARER_TOKEN` | X API access |
+| `TEMPLATE_SEED_DATA` | JSON input for explicit template seeding |
 
 Exact names and defaults can evolve. Check `memelab-api/.env.example`
 and `src/config/` before deployment. Production startup should fail fast
@@ -964,7 +848,7 @@ on malformed or missing required configuration.
 
 Never place secrets in source files, frontend variables or Git.
 
-------------------------------------------------------------------------
+---
 
 ## Local development
 
@@ -978,14 +862,14 @@ Never place secrets in source files, frontend variables or Git.
 
 ### 1. Start the backend
 
-``` bash
+```bash
 cd memelab-api
 cp .env.example .env
 ```
 
 Configure local values in `.env`. Typical local settings:
 
-``` env
+```env
 NODE_ENV=development
 PORT=4000
 FRONTEND_URL=http://localhost:3001
@@ -997,7 +881,7 @@ COOKIE_SECURE=false
 
 Start PostgreSQL and the API:
 
-``` bash
+```bash
 docker compose up -d
 npm install
 npm run db:migrate:deploy
@@ -1012,20 +896,20 @@ API docs: `http://localhost:4000/api/docs`
 
 In another terminal:
 
-``` bash
+```bash
 cd memelab-web
 cp .env.example .env.local
 ```
 
 Set:
 
-``` env
+```env
 NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
 ```
 
 Then:
 
-``` bash
+```bash
 npm install
 npm run dev -- -p 3001
 ```
@@ -1039,7 +923,7 @@ frontend API URL must point to the backend.
 
 Add credentials to the backend `.env`:
 
-``` env
+```env
 GROQ_API_KEY=
 GEMINI_API_KEY=
 TAVILY_API_KEY=
@@ -1049,7 +933,7 @@ Keep schedulers disabled while initially validating the application. Use
 admin-triggered runs for controlled tests. Enable scheduled execution
 only after reviewing provider quotas, run caps and operational settings.
 
-------------------------------------------------------------------------
+---
 
 ## Database commands
 
@@ -1057,44 +941,44 @@ Run from `memelab-api/`.
 
 Apply committed migrations:
 
-``` bash
+```bash
 npm run db:migrate:deploy
 ```
 
 Create a development migration:
 
-``` bash
+```bash
 npx prisma migrate dev --name describe_the_change
 ```
 
 Generate Prisma client:
 
-``` bash
+```bash
 npx prisma generate
 ```
 
 Open Prisma Studio:
 
-``` bash
+```bash
 npx prisma studio
 ```
 
 Seed approved templates:
 
-``` bash
+```bash
 npm run db:seed
 ```
 
 Convert the starter manifest to eligible seed JSON:
 
-``` bash
+```bash
 node scripts/starter-template-seed.mjs
 ```
 
 Review generated output before seeding. A source URL or frontend badge
 is not sufficient rights evidence.
 
-------------------------------------------------------------------------
+---
 
 ## Testing
 
@@ -1102,7 +986,7 @@ is not sufficient rights evidence.
 
 From `memelab-api/`:
 
-``` bash
+```bash
 npm test
 npm run build
 ```
@@ -1116,7 +1000,7 @@ when relevant.
 
 From `memelab-web/`:
 
-``` bash
+```bash
 npm run lint
 npm run build
 ```
@@ -1138,18 +1022,18 @@ The latest Phase 7 audit report supplied for this repository recorded:
 These are historical results, not a guarantee about the current working
 tree. Re-run checks after changes.
 
-------------------------------------------------------------------------
+---
 
 ## Deployment
 
 Intended deployment split:
 
-  Component   Platform
-  ----------- ----------------------------------
-  Frontend    Vercel
-  Backend     Render Web Service
-  Database    PostgreSQL provider such as Neon
-  Images      Cloudinary
+| Component | Platform |
+| --- | --- |
+| Frontend | Vercel |
+| Backend | Render Web Service |
+| Database | PostgreSQL provider such as Neon |
+| Images | Cloudinary |
 
 ### Backend on Render
 
@@ -1165,7 +1049,7 @@ The root `render.yaml` defines the Render Blueprint.
 
 Typical build flow:
 
-``` bash
+```bash
 npm install
 npx prisma migrate deploy
 npx prisma generate
@@ -1174,7 +1058,7 @@ npm run build
 
 Start command:
 
-``` bash
+```bash
 npm start
 ```
 
@@ -1194,7 +1078,7 @@ Use the exact commands in the current `render.yaml` and backend
 
 For cross-site production cookies:
 
-``` env
+```env
 COOKIE_SAME_SITE=none
 COOKIE_SECURE=true
 ```
@@ -1219,27 +1103,27 @@ Use HTTPS for both frontend and API.
 -   [ ] Admin review and explicit publishing have been tested.
 -   [ ] Database backup and retention policies are configured.
 
-------------------------------------------------------------------------
+---
 
 ## Operations
 
 The latest Phase 7 audit reported these effective local settings.
 Production values must be verified in the deployed environment.
 
-  Setting                         Audited local value
-  ------------------------------- ----------------------------
-  Trend discovery interval        4 hours
-  AI engine interval              2 hours
-  Maximum trends queued per run   5
-  Search budget per run           15
-  Maximum concepts per trend      3
-  Maximum memes per cycle         3
-  Job lock TTL                    10 minutes
-  Lock heartbeat                  2 minutes
-  LLM primary                     Groq `openai/gpt-oss-120b`
-  LLM fallback                    Gemini
-  Global rate limit               300 requests / 15 minutes
-  Auth rate limit                 20 requests / 15 minutes
+| Setting | Audited local value |
+| --- | --- |
+| Trend discovery interval | 4 hours |
+| AI engine interval | 2 hours |
+| Maximum trends queued per run | 5 |
+| Search budget per run | 15 |
+| Maximum concepts per trend | 3 |
+| Maximum memes per cycle | 3 |
+| Job lock TTL | 10 minutes |
+| Lock heartbeat | 2 minutes |
+| LLM primary | Groq `openai/gpt-oss-120b` |
+| LLM fallback | Gemini |
+| Global rate limit | 300 requests / 15 minutes |
+| Auth rate limit | 20 requests / 15 minutes |
 
 Operational notes:
 
@@ -1257,7 +1141,7 @@ Operational notes:
 -   Expired locks from stopped local processes are designed to be
     reclaimed by the recovery mechanism.
 
-------------------------------------------------------------------------
+---
 
 ## Limitations and roadmap
 
@@ -1331,7 +1215,7 @@ the codebase.
 8.  Collect meaningful audience data before considering autonomous
     publishing.
 
-------------------------------------------------------------------------
+---
 
 ## Contributing
 
@@ -1347,7 +1231,7 @@ the codebase.
 10. Update this README when architecture, environment variables, routes
     or operational behavior changes.
 
-------------------------------------------------------------------------
+---
 
 ## License
 
@@ -1355,7 +1239,7 @@ Add the project's chosen software licence before making the repository
 public. Without a licence file, reuse of this code is not automatically
 permitted.
 
-------------------------------------------------------------------------
+---
 
 ## README visuals and motion
 
